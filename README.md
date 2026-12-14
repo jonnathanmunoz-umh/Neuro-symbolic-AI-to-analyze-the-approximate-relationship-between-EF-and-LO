@@ -1,0 +1,2 @@
+# Neuro-symbolic-AI-to-analyze-the-approximate-relationship-between-EF-and-LO
+A new methodology is proposed that follows a neuro-symbolic architecture, combining network estimation using the Lasso technique, community detection, integration of psychometric methods, and semantic and computational modeling in an optimized matrix using neural networks. To analyze the relationship between learning outcome and executive functions
